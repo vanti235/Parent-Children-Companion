@@ -160,4 +160,4 @@ We welcome contributions and discussions around this project. The following file
 
 ## 📜 License
 
-[MIT](LICENSE)
+[MIT](LICENSE.md)
