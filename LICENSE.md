@@ -4,7 +4,7 @@
 
 MIT License
 
-Copyright (c) 2026 Parent-Child Companion contributors
+Copyright (c) 2026 亲子同行（Parent-Child Companion）Lite contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -28,7 +28,7 @@ SOFTWARE.
 
 MIT 许可证
 
-版权所有 (c) 2026 亲子同行（Parent-Child Companion）贡献者
+版权所有 (c) 2026 亲子同行（Parent-Child Companion）精简版贡献者
 
 特此免费授予任何获得本软件及相关文档（以下简称"软件"）副本的人以下权利：在不受限制的情况下处理本软件，包括但不限于使用、复制、修改、合并、发布、分发、再许可和/或销售软件副本的权利，以及允许获得本软件的人据此行事的权利，但须遵守以下条件：
 
