@@ -1,4 +1,4 @@
-# Parent-Child Companion · Lite · 亲子同行（精简版）
+# Parent-Child Companion Lite · 亲子同行（精简版）
 
 > A streamlined version of the **Parent-Child Companion** skill — the same empathy-first, five-phase guided conversation, condensed into **six core topic areas**. For parents and children, together or separately.
 
