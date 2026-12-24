@@ -119,6 +119,14 @@ The psychological framework of this skill **synthesizes and adapts classic psych
 - It **never diagnoses**, **never decides which side is at fault**, and **never makes decisions for the user**.
 - In cases of self-harm, domestic violence, sexual assault, or severe psychological crises, seek professional help or contact authorities first.
 
+## 🏢 About Us
+
+This skill is developed and maintained by **Beijing GaiaCheery Information & Technology Co., Ltd.**, a professional organization dedicated to psychology. Our long-standing practice in parent–child relationship and family psychology research and counseling underpins the framework and methodology of this skill.
+
+![Company logo](images/company-logo.png)
+
+For deeper, more personalized support, you are welcome to connect with our professional counselors through our WeChat mini-program, **Lanling Weihu (蓝灵护卫)**.
+
 ## 💎 Get the Full Version · 获取完整版
 
 The Lite version covers **6 of the 12 topic areas**. The **full version** additionally covers family structure & fairness, values & lifestyle generation gap, adolescent identity, behavior & responsibility, parents' own issues, special stages & major transitions, plus expansion topics — with an expanded theory library and case bank.
